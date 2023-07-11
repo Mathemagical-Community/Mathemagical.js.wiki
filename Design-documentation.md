@@ -25,3 +25,10 @@ Having separate classes for different types of coordinate systems seems consiste
 </summary>
 The 2D and 3D Cartesian windows overlap a lot; also, having them belong to a single class would be consistent with p5’s <code>createCanvas()</code> and <code>createGraphics()</code>, which accept an optional 2D or 3D renderer parameter.
 </details>
+
+<details>
+<summary>
+<b>Can <code>.background()</code> and <code>.border()</code> accept objects as parameters?</b>
+</summary>
+Yes. This is consistent with p5’s <a href = "https://p5js.org/reference/#/p5/background"><code>background()</code></a>. Since <code>border()</code> doesn’t exist in p5, Mathemagical provides a Mathemagical border object, which can be created with <code>.createBorder()</code>.
+</details>
