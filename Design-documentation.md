@@ -59,3 +59,12 @@ Using the same object-oriented approach for all drawings allows us to provide a 
 
 <p>Also, for each drawing object, the render function and constructor function will accept the same individual parameters (e.g. <code>w.point(x, y)</code> and <code>w.createPoint(x, y)</code>). (If individual arguments are passed to a drawing function, then they’ll be passed to an object constructor internally.)</p>
 </details>
+
+<details>
+<summary>
+<b>Are there any trade-offs involved with extending p5’s interface (e.g. <code>square(x, y, s)</code>) to object-oriented drawing (e.g. <code>square(mySquare)</code>)?</b>
+</summary>
+<p>There is one issue we’ve observed. In order to make p5’s interface work in a custom graph window <code>w</code>, we need to have rendering methods like <code>w.point()</code>. However, in object-oriented programming, there are benefits to encapsulating the rendering methods with the objects being rendered, with syntax like <code>myPoint.render()</code>. We could invoke these object-level rendering methods from a single method of the window class, with syntax like <code>w.draw(myPoint)</code>. But, we want to provide an interface that’s consistent with p5’s.</p>
+
+<p>Our solution is to define <code>.render()</code> methods in the classes for the individual drawing objects, and then register wrapper functions on the graph window’s prototype. In other words, the user can call <code>w.point()</code>, but this just tells the library to call <code>myPoint.render()</code>. This is consistent with p5’s interface, it maintains encapsulation, and it’s extensible. The trade-off is that the codebase needs to include wrapper functions that aren’t necessary with the <code>w.draw(myPoint)</code> approach.</p>
+</details>
