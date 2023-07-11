@@ -1,7 +1,7 @@
 
 # Design FAQ
 
-This FAQ indicates the rationale for the current design decisions and related issues. Since the subject of this section is library design and development, rather than library usage, some familiarity with software design practices is assumed.
+This FAQ indicates the rationale for the proposed design of [Mathemagical.js](https://github.com/Mathemagical-Community/Mathemagical.js). The current page is part of the broader [documentation of the Mathemagical prototype](./). Since the subject of this section is library design and development, rather than library usage, some familiarity with software design practices is assumed.
 
 ## Environment
 
