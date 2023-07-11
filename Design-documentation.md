@@ -62,7 +62,7 @@ Using the same object-oriented approach for all drawings allows us to provide a 
 
 <details>
 <summary>
-<b>Are there any trade-offs involved with extending p5’s interface (e.g. <code>square(x, y, s)</code>) to object-oriented drawing (e.g. <code>square(mySquare)</code>)?</b>
+<b>Are there trade-offs to adding object-oriented drawing (<code>square(mySquare)</code>) to p5's interface (<code>square(x, y, s)</code>)?</b>
 </summary>
 <p>There is one issue we’ve observed. In order to make p5’s interface work in a custom graph window <code>w</code>, we need to have rendering methods like <code>w.point()</code>. However, in object-oriented programming, there are benefits to encapsulating the rendering methods with the objects being rendered, with syntax like <code>myPoint.render()</code>. We could invoke these object-level rendering methods from a single method of the window class, with syntax like <code>w.draw(myPoint)</code>. But, we want to provide an interface that’s consistent with p5’s.</p>
 
