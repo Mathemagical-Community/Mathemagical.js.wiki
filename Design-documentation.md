@@ -90,7 +90,7 @@ Animations and interactions may require properties to be modified after the init
 
 <p>In this approach, <a href = "https://p5js.org/reference/#/p5.Vector">p5 vectors</a> can be neatly classified as model objects, and drawing objects can be analogized to DOM elements created with <a href = "https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement">document.createElement()</a>. Another benefit to the current approach is that we don’t need to pass in a graph window to <code>w.createCircle()</code>, so it can take the same parameters as p5’s <code>circle()</code>.</p>
 
-<p>This does leave the question of whether to create animation and interaction objects with syntax like <code>w.createRotation()</code>, <code>createRotation()</code>, or both. When these are used to update or activate a drawing object, they’ll have access to that drawing object’s graph window, so it may not be necessary to attach these to a particular window when they’re created. For now, we’ve used the <code>w.createRotation()</code> syntax, in order to provide an interface that’s as uniform as possible across drawing objects, animation objects, and interaction objects.</p>
+<p>This does leave the question of whether to create animation and interaction objects with syntax like <code>w.createRotation()</code>, <code>createRotation()</code>, or both. When these are used to update or stimulate a drawing object, they’ll have access to that drawing object’s graph window, so it may not be necessary to attach these to a particular window when they’re created. For now, we’ve used the <code>w.createRotation()</code> syntax, in order to provide an interface that’s as uniform as possible across drawing objects, animation objects, and interaction objects.</p>
 </details>
 
 ## Animation
@@ -102,13 +102,13 @@ We'll add any significant questions about the design of animation objects here, 
 <b>How does the proposed event-handling interface compare to the browser’s event handling APIs?</b>
 </summary>
 <p>The event-handling APIs built into the browser have the syntax 
-<code>eventTarget.addEventListener(type, listener, options)</code>. Our interface has the syntax <code>drawingObject.activate(interactionObject)</code>.</p>
+<code>eventTarget.addEventListener(type, listener, options)</code>. Our interface has the syntax <code>drawingObject.stimulate(interactionObject)</code>.</p>
 
 <p>
 We see several advantages to our proposed interface:
 <ol> 
 <li>The main components of Mathemagical.js are drawing, animation, and interaction. A consistent, object-oriented approach to all three components improves the user experience.</li>
-<li>The current design accommodates the same type of usage as the browser APIs: replace <code>eventTarget.addEventListener</code> with <code>drawingObject.activate</code> and replace <code>type, listener, options</code> with an <code>interactionObject</code> that encapsulates those inputs.</li>
+<li>The current design accommodates the same type of usage as the browser APIs: replace <code>eventTarget.addEventListener</code> with <code>drawingObject.stimulate</code> and replace <code>type, listener, options</code> with an <code>interactionObject</code> that encapsulates those inputs.</li>
 <li>Interaction objects combine flexibility with simplicity. They can store a lot of information about the interaction, so the user doesn’t need to pass in long parameter lists (which are hard to remember) or object literals (which require beginners to learn additional syntax).</li>
 </ol>
 </p>
