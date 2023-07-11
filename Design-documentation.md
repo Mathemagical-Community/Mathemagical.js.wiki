@@ -51,7 +51,7 @@ Using the same object-oriented approach for all drawings allows us to provide a 
 
 <details>
 <summary>
-<b>Will it be possible to draw Mathemagical shapes by passing in individual arguments, instead of objects, to the drawing functions?
+<b>Is it possible to draw Mathemagical shapes by passing in individual arguments instead of objects?
 </b>
 </summary>
 
