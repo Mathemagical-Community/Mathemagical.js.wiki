@@ -75,3 +75,20 @@ Using the same object-oriented approach for all drawings allows us to provide a 
 </summary>
 Animations and interactions may require properties to be modified after the initial object construction. A <code>.set()</code> method allows them to be modified in the same way that they were originally set. This is also consistent with the <code>.set()</code> method of <code>p5.Vector</code> objects. Properties not specified during the initial object construction can be modified with their own setters using p5 syntax (e.g. stroke can be set with <code>.stroke()</code>).
 </details>
+
+<details>
+<summary>
+<b>Would it be better to create objects with syntax like <code>createCircle()</code>, instead of <code>w.createCircle()</code>?</b>
+</summary>
+<p>We currently plan to support both types of commands, with different meanings attached to each:
+<ul>
+<li>Creating a circle with <code>createCircle()</code> means it’s created without specifying a graph window, so it’s a <i>model object</i>. It has mathematical properties like a center and a radius, and methods that compute properties like area and circumference.</li>
+
+<li>Creating a circle with <code>w.createCircle()</code> means it’s created in a graph window for drawing, so it’s a <i>drawing object</i>. In addition to mathematical properties, it has physical properties like a color, a thickness, and a position that we can point to.</li>
+</ul>
+</p>
+
+<p>In this approach, <a href = "https://p5js.org/reference/#/p5.Vector">p5 vectors</a> can be neatly classified as model objects, and drawing objects can be analogized to DOM elements created with <a href = "https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement">document.createElement()</a>. Another benefit to the current approach is that we don’t need to pass in a graph window to <code>w.createCircle()</code>, so it can take the same parameters as p5’s <code>circle()</code>.</p>
+
+<p>This does leave the question of whether to create animation and interaction objects with syntax like <code>w.createRotation()</code>, <code>createRotation()</code>, or both. When these are used to update or activate a drawing object, they’ll have access to that drawing object’s graph window, so it may not be necessary to attach these to a particular window when they’re created. For now, we’ve used the <code>w.createRotation()</code> syntax, in order to provide an interface that’s as uniform as possible across drawing objects, animation objects, and interaction objects.</p>
+</details>
