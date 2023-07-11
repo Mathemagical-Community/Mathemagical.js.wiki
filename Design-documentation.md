@@ -92,3 +92,6 @@ Animations and interactions may require properties to be modified after the init
 
 <p>This does leave the question of whether to create animation and interaction objects with syntax like <code>w.createRotation()</code>, <code>createRotation()</code>, or both. When these are used to update or activate a drawing object, they’ll have access to that drawing object’s graph window, so it may not be necessary to attach these to a particular window when they’re created. For now, we’ve used the <code>w.createRotation()</code> syntax, in order to provide an interface that’s as uniform as possible across drawing objects, animation objects, and interaction objects.</p>
 </details>
+
+## Animation
+We'll add any significant questions about the design of animation objects here, as they arise.
