@@ -18,3 +18,10 @@ This may make sense, given Mathemagical's overall object-oriented approach. Curr
 </summary>
 Having separate classes for different types of coordinate systems seems consistent with <a href = "https://en.wikipedia.org/wiki/SOLID">SOLID development</a>. It also reduces the number of parameters that need to be passed in when creating the windows.
 </details>
+
+<details>
+<summary>
+<b>Why have a single class for both 2D and 3D Cartesian coordinates?</b>
+</summary>
+The 2D and 3D Cartesian windows overlap a lot; also, having them belong to a single class would be consistent with p5’s <code>createCanvas()</code> and <code>createGraphics()</code>, which accept an optional 2D or 3D renderer parameter.
+</details>
