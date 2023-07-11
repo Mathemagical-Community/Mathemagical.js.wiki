@@ -113,3 +113,14 @@ We see several advantages to our proposed interface:
 </ol>
 </p>
 </details>
+
+<details>
+<summary>
+<b>Why not use parallel names, like <code>objectIsHovered</code> and <code>objectHovered</code>, or <code>hoverDetector</code> and <code>hoverResponder</code>?</b>
+</summary>
+<p>The p5 library has event handlers with names like <code>mousePressed</code>, and we’d like our naming scheme to be consistent with p5’s, so that rules out <code>hoverDetector</code> and <code>hoverResponder</code>.</p>
+
+<p>The name <code>objectIsHovered</code> is problematic because users will expect it to return a Boolean; in our usage, it would only set the event handler. Moreover, in p5, the only function with a similar name is <code>keyIsDown</code>, and that accepts the key to check for as an input, rather than accepting a callback function.</p>
+
+<p>We've opted to use the name <code>setObjectIsHovered()</code>, to make it clear that the function only sets the listener and does not return a Boolean. For the event handler, the name <code>setObjectHovered</code> would also make sense, but it would introduce an inconsistency with p5’s interface. Fortunately, there is an advantage to including “set” only in the names of the event listeners: it provides an extra cue for distinguishing event listeners from event handlers.</p>
+</details>
