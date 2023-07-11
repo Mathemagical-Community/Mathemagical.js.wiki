@@ -32,3 +32,12 @@ The 2D and 3D Cartesian windows overlap a lot; also, having them belong to a sin
 </summary>
 Yes. This is consistent with p5’s <a href = "https://p5js.org/reference/#/p5/background"><code>background()</code></a>. Since <code>border()</code> doesn’t exist in p5, Mathemagical provides a Mathemagical border object, which can be created with <code>.createBorder()</code>.
 </details>
+
+## Drawing
+
+<details>
+<summary>
+<b>Are drawing objects based on any kind of general model?</b>
+</summary>
+Currently, yes. The prototype library uses a simple vertex-based model for now. For example, a square is represented as a sequence of four vertices, and this is used to apply transforms to individual objects rather than the entire canvas. We’ll likely abstract this model into a base class for all drawing objects, which would enable a variety of other features (e.g. <a href = "https://docs.manim.community/en/stable/tutorials/building_blocks.html?highlight=next_to#placing-mobjects">Manim’s methods for placing objects</a>, such as <code>next_to</code>; tracing or homotopy animations; interactively applied transforms; or built-in event listeners for hover events).
+</details>
