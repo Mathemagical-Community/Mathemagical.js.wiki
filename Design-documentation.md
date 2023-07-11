@@ -48,3 +48,14 @@ Currently, yes. The prototype library uses a simple vertex-based model for now. 
 </summary>
 Using the same object-oriented approach for all drawings allows us to provide a consistent interface: <code>createPoint()</code> and <code>createArrow()</code> work the same way.
 </details>
+
+<details>
+<summary>
+<b>Will it be possible to draw Mathemagical shapes by passing in individual arguments, instead of objects, to the drawing functions?
+</b>
+</summary>
+
+<p>Yes. All drawing commands for p5 shapes and Mathemagical shapes will accept two kinds of input: individual arguments and objects. Individual arguments will be more familiar to most p5 users, and objects will be more flexible. Both will be supported within the same interface, just as p5’s <code>point()</code> supports individual arguments for the coordinates or a single vector argument.</p>
+
+<p>Also, for each drawing object, the render function and constructor function will accept the same individual parameters (e.g. <code>w.point(x, y)</code> and <code>w.createPoint(x, y)</code>). (If individual arguments are passed to a drawing function, then they’ll be passed to an object constructor internally.)</p>
+</details>
