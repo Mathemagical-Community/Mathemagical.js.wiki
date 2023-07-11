@@ -68,3 +68,10 @@ Using the same object-oriented approach for all drawings allows us to provide a 
 
 <p>Our solution is to define <code>.render()</code> methods in the classes for the individual drawing objects, and then register wrapper functions on the graph window’s prototype. In other words, the user can call <code>w.point()</code>, but this just tells the library to call <code>myPoint.render()</code>. This is consistent with p5’s interface, it maintains encapsulation, and it’s extensible. The trade-off is that the codebase needs to include wrapper functions that aren’t necessary with the <code>w.draw(myPoint)</code> approach.</p>
 </details>
+
+<details>
+<summary>
+<b>Why provide a <code>.set()</code> method with the same parameters as the object constructors?</b>
+</summary>
+Animations and interactions may require properties to be modified after the initial object construction. A <code>.set()</code> method allows them to be modified in the same way that they were originally set. This is also consistent with the <code>.set()</code> method of <code>p5.Vector</code> objects. Properties not specified during the initial object construction can be modified with their own setters using p5 syntax (e.g. stroke can be set with <code>.stroke()</code>).
+</details>
