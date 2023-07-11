@@ -18,9 +18,7 @@ For the future, we're considering [Vite](https://vitejs.dev/) as a replacement f
 
 # Design documentation
 
-It's a good idea to check here before making changes to the interface (i.e. the API), for two purposes:
+It's a good idea to check [Mathemagical's design documentation](../Design-documentation) before making changes to the interface, for two purposes:
 
 1. To ensure that any changes take the rationale for the existing design into account.
 2. To update the list of design decisions or their respective rationales.
-
-We'll link to the design documentation wiki from here.
