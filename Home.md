@@ -24,5 +24,5 @@ For the future, we're considering [Vite](https://vitejs.dev/) as a replacement f
 
 While we're in the prototype phase, we may make changes to the interface. Before doing so, we can check our [design documentation](./Design-documentation), in order to
 
-1. ensure that any changes take the rationale for the existing design into account
+1. ensure that any changes account for the existing design rationale
 2. update the list of design decisions or their respective rationales
