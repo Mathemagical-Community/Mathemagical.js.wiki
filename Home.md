@@ -22,7 +22,7 @@ For the future, we're considering [Vite](https://vitejs.dev/) as a replacement f
 
 ## Designing
 
-It's a good idea to check [Mathemagical's design documentation](./Design-documentation) before making changes to the interface, for two purposes:
+While we're in the prototype phase, we may make changes to the interface. Before doing so, we can check our [design documentation](./Design-documentation), in order to
 
-1. To ensure that any changes take the rationale for the existing design into account.
-2. To update the list of design decisions or their respective rationales.
+1. ensure that any changes take the rationale for the existing design into account
+2. update the list of design decisions or their respective rationales
