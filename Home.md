@@ -2,7 +2,7 @@
 
 Right now, we're using this as a place to document the project. 
 
-# Principles
+# Design principles
 
 * **Accessibility**: It must be easy for beginner users and contributors. 
 * **Interactivity**: It must be easy to make visualizations interactive!
