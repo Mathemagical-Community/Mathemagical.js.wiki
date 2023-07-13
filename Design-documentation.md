@@ -39,7 +39,7 @@ Yes. This is consistent with p5’s <a href = "https://p5js.org/reference/#/p5/b
 <summary>
 <b>Are drawing objects based on any kind of general model?</b>
 </summary>
-Currently, yes. The prototype library uses a simple vertex-based model for now. For example, a square is represented as a sequence of four vertices, and this is used to apply transforms to individual objects rather than the entire canvas. We’ll likely abstract this model into a base class for all drawing objects, which would enable a variety of other features (e.g. <a href = "https://docs.manim.community/en/stable/tutorials/building_blocks.html?highlight=next_to#placing-mobjects">Manim’s methods for placing objects</a>, such as <code>next_to</code>; tracing or homotopy animations; interactively applied transforms; or built-in event listeners for hover events).
+Currently, yes. The prototype library uses a simple vertex-based model for now. For example, a square is represented as a sequence of four vertices, and this is used to apply transforms to individual objects rather than the entire canvas. We’ll likely abstract this model into a base class for all drawing objects, which would enable a variety of other features (e.g. <a href = "https://docs.manim.community/en/stable/tutorials/building_blocks.html?highlight=next_to#placing-mobjects">Manim’s methods for placing objects</a>, such as <code>next_to</code>; tracing or homotopy animations; interactively applied transforms; or built-in listeners for hover events).
 </details>
 
 <details>
