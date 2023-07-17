@@ -39,7 +39,15 @@ Yes. This is consistent with p5’s <a href = "https://p5js.org/reference/#/p5/b
 <summary>
 <b>Are drawing objects based on any kind of general model?</b>
 </summary>
-Currently, yes. The prototype library uses a simple vertex-based model for now. For example, a square is represented as a sequence of four vertices, and this is used to apply transforms to individual objects rather than the entire canvas. We’ll likely abstract this model into a base class for all drawing objects, which would enable a variety of other features (e.g. <a href = "https://docs.manim.community/en/stable/tutorials/building_blocks.html?highlight=next_to#placing-mobjects">Manim’s methods for placing objects</a>, such as <code>next_to</code>; tracing or homotopy animations; interactively applied transforms; or built-in listeners for hover events).
+<p>Currently, yes. The prototype library uses a simple vertex-based model. For example, a square is represented as a sequence of four vertices. This has many benefits:
+<ul>
+<li>We have the option of applying transforms directly to individual objects, rather than the entire canvas.</li>
+<li>We can have separate update and render commands; this works well with the p5 draw loop and allows different updates for animations and interactions to be applied before rendering.</li>
+<li>We can support a variety of other features, including <a href = "https://docs.manim.community/en/stable/tutorials/building_blocks.html?highlight=next_to#placing-mobjects">Manim’s methods for placing objects</a>, such as <code>next_to</code>; tracing or homotopy animations; interactively applied transforms; and built-in listeners for hover events.</li>
+</ul>
+</p>
+
+An interesting trade-off is that native p5 shapes are drawn with the usual syntax, but the implementation is different. For example, calling the graph window's <code>square()</code> method does not actually invoke p5's <code>square()</code> function. We currently render a square by including its vertices inside the more general <code>beginShape()</code>/<code>endShape()</code> commands, in order to account for any transformations to its vertices.
 </details>
 
 <details>
