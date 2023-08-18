@@ -121,5 +121,5 @@ We see several advantages to our proposed interface:
 </ol>
 </p>
 
-For users who want to customize the default event listeners and handlers used by Mathemagical interaction objects, we provide an interface that's very close to that of <code>eventTarget.addEventListener(type, listener, options)</code>. For a more detailed description of this feature, see [pull request #10](https://github.com/Mathemagical-Community/Mathemagical.js/pull/10).
+For users who want to customize the default event handlers used by Mathemagical interaction objects, we provide an interface that's very close to that of <code>eventTarget.addEventListener(type, listener, options)</code>.
 </details>
