@@ -110,16 +110,16 @@ We'll add any significant questions about the design of animation objects here, 
 <b>How does the proposed event-handling interface compare to the browser’s event-handling APIs?</b>
 </summary>
 <p>The event-handling APIs built into the browser have the syntax 
-<code>eventTarget.addEventListener(type, listener, options)</code>. Our main interface has the syntax <code>drawingObject.takeInput(interactionObject)</code>.</p>
+<code>eventTarget.addEventListener(type, listener, options)</code>. Our main interface has the syntax <code>drawingObject.takeInput(controllerObject)</code>.</p>
 
 <p>
 We see several advantages to our proposed interface:
 <ol> 
 <li>The main components of Mathemagical.js are drawing, animation, and interaction. A consistent, object-oriented approach to all three components improves the user experience.</li>
-<li>The current design accommodates the same type of usage as the browser APIs: replace <code>eventTarget.addEventListener</code> with <code>drawingObject.takeInput</code> and replace <code>type, listener, options</code> with an <code>interactionObject</code> that encapsulates those inputs.</li>
-<li>Interaction objects combine flexibility with simplicity. They can store a lot of information about the interaction, including multiple listener-handler pairs, and they can be created with one command.</li>
+<li>The current design accommodates the same type of usage as the browser APIs: replace <code>eventTarget.addEventListener</code> with <code>drawingObject.takeInput</code> and replace <code>type, listener, options</code> with a <code>controllerObject</code> that encapsulates those inputs.</li>
+<li>Controller objects combine flexibility with simplicity. They can store a lot of information about the interaction, including multiple listener-handler pairs, and they can be created with one command.</li>
 </ol>
 </p>
 
-For users who want to customize the default event handlers used by Mathemagical interaction objects, we provide an interface that's very close to that of <code>eventTarget.addEventListener(type, listener, options)</code>.
+For users who want to customize the default event handlers used by Mathemagical controller objects, we provide an interface that's very close to that of <code>eventTarget.addEventListener(type, listener, options)</code>.
 </details>
