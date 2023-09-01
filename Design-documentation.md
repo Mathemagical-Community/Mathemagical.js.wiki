@@ -107,7 +107,7 @@ We'll add any significant questions about the design of animation objects here, 
 ## Interaction
 <details>
 <summary>
-<b>How does the proposed event-handling interface compare to the browser’s event handling APIs?</b>
+<b>How does the proposed event-handling interface compare to the browser’s event-handling APIs?</b>
 </summary>
 <p>The event-handling APIs built into the browser have the syntax 
 <code>eventTarget.addEventListener(type, listener, options)</code>. Our main interface has the syntax <code>drawingObject.takeInput(interactionObject)</code>.</p>
